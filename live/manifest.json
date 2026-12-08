@@ -1,7 +1,7 @@
 {
- "total": 189,
- "done": 189,
- "updated": "2026-12-08T04:07:35Z",
+ "total": 202,
+ "done": 202,
+ "updated": "2026-12-08T07:58:03Z",
  "items": [
   {
    "id": "HYB_SINNER_SKA_F2",
@@ -8569,6 +8569,332 @@
    "sound_seed": "euphoric calm, bloom · 118-124 BPM · A minor to C major lift · granular bloom swells; sub pulse like a heartbeat; shimmering bell lead · arc: slow bloom intro into a euphoric but soft peak",
    "qa": "Strong color and contrast. Ring is a thin single row of hexes; reflection lands on the figure.",
    "note": "CONCEPT: A glowing magenta-tangerine cloud bloom opens from a violet dusk lake as a lone figure watches from the shore.  ·  SOUND SEED: euphoric calm, bloom · 118-124 BPM · A minor to C major lift · granular bloom swells; sub pulse like a heartbeat; shimmering bell lead · arc: slow bloom intro into a euphoric but soft peak  ·  QA: Strong color and contrast. Ring is a thin single row of hexes; reflection lands on the figure."
+  },
+  {
+   "id": "DEC8_DREAMSHIP_HOUSE_R6",
+   "title": "Dreamship house · locked hero",
+   "theme": "Dec 8 · Finals for review",
+   "section": "Dec 8 · Finals for review",
+   "status": "keep",
+   "rooms": [
+    "Dec 8 · Finals for review",
+    "DEC 8:Dec 8 · Finals for review"
+   ],
+   "updated": "2026-12-08T07:58:03Z",
+   "kind": "general",
+   "kindLabel": "DEC 8 · LOCKED",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "final",
+    "dreamship",
+    "locked"
+   ],
+   "hue": "mixed",
+   "batch": "dec8_finals_20261208",
+   "file": "img/DEC8_DREAMSHIP_HOUSE_R6.b64",
+   "note": "LOCKED. Spirit's pick for the dreamship hero, kept as is (no vote needed). One gold honeycomb halo, pink house ship over green hills, real mushrooms. Single render, halo generated in-frame. Web copy only; the 3000px original is in /workspace/halo/art/dreamship_2026-12-08/."
+  },
+  {
+   "id": "DEC8_DREAMSHIP_HOUSE_R6ALT",
+   "title": "Dreamship house · alternate",
+   "theme": "Dec 8 · Finals for review",
+   "section": "Dec 8 · Finals for review",
+   "status": "review",
+   "rooms": [
+    "Dec 8 · Finals for review",
+    "DEC 8:Dec 8 · Finals for review"
+   ],
+   "updated": "2026-12-08T07:58:03Z",
+   "kind": "general",
+   "kindLabel": "DEC 8 · FINAL FOR REVIEW",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "final",
+    "dreamship"
+   ],
+   "hue": "mixed",
+   "batch": "dec8_finals_20261208",
+   "file": "img/DEC8_DREAMSHIP_HOUSE_R6ALT.b64",
+   "note": "Alternate to the locked hero: same house ship, halo gap ~5%, mushrooms on the roof. Designer's pick of the series before Spirit chose the lead."
+  },
+  {
+   "id": "DEC8_DREAMSHIP_TWOSHIPS_R6",
+   "title": "Dreamship · two ships",
+   "theme": "Dec 8 · Finals for review",
+   "section": "Dec 8 · Finals for review",
+   "status": "review",
+   "rooms": [
+    "Dec 8 · Finals for review",
+    "DEC 8:Dec 8 · Finals for review"
+   ],
+   "updated": "2026-12-08T07:58:03Z",
+   "kind": "general",
+   "kindLabel": "DEC 8 · FINAL FOR REVIEW",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "final",
+    "dreamship"
+   ],
+   "hue": "mixed",
+   "batch": "dec8_finals_20261208",
+   "file": "img/DEC8_DREAMSHIP_TWOSHIPS_R6.b64",
+   "note": "Two-ship frame, thinner single halo ring with open cells, note-bar wings. Designer: passes."
+  },
+  {
+   "id": "DEC8_DREAMSHIP_CROSSOVER_R6",
+   "title": "Dreamship · crossover poster",
+   "theme": "Dec 8 · Finals for review",
+   "section": "Dec 8 · Finals for review",
+   "status": "review",
+   "rooms": [
+    "Dec 8 · Finals for review",
+    "DEC 8:Dec 8 · Finals for review"
+   ],
+   "updated": "2026-12-08T07:58:03Z",
+   "kind": "general",
+   "kindLabel": "DEC 8 · FINAL FOR REVIEW",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "final",
+    "dreamship"
+   ],
+   "hue": "mixed",
+   "batch": "dec8_finals_20261208",
+   "file": "img/DEC8_DREAMSHIP_CROSSOVER_R6.b64",
+   "note": "Crossover poster layout with the whole r6 two-ship render as the inset. Designer: passes."
+  },
+  {
+   "id": "DEC8_FRUIT_POMEGRANATE",
+   "title": "Fruit · pomegranate",
+   "theme": "Dec 8 · Finals for review",
+   "section": "Dec 8 · Finals for review",
+   "status": "review",
+   "rooms": [
+    "Dec 8 · Finals for review",
+    "DEC 8:Dec 8 · Finals for review"
+   ],
+   "updated": "2026-12-08T07:58:03Z",
+   "kind": "general",
+   "kindLabel": "DEC 8 · FINAL FOR REVIEW",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "final",
+    "fruit"
+   ],
+   "hue": "mixed",
+   "batch": "dec8_finals_20261208",
+   "file": "img/DEC8_FRUIT_POMEGRANATE.b64",
+   "note": "Fruit neo-brutal round 5, pomegranate. Native 1024 render (generator max), not upscaled."
+  },
+  {
+   "id": "DEC8_FRUIT_PEAR",
+   "title": "Fruit · pear (lead)",
+   "theme": "Dec 8 · Finals for review",
+   "section": "Dec 8 · Finals for review",
+   "status": "review",
+   "rooms": [
+    "Dec 8 · Finals for review",
+    "DEC 8:Dec 8 · Finals for review"
+   ],
+   "updated": "2026-12-08T07:58:03Z",
+   "kind": "general",
+   "kindLabel": "DEC 8 · FINAL FOR REVIEW",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "final",
+    "fruit"
+   ],
+   "hue": "mixed",
+   "batch": "dec8_finals_20261208",
+   "file": "img/DEC8_FRUIT_PEAR.b64",
+   "note": "Fruit neo-brutal round 5, pear, the lead of the three. Native 1024 render."
+  },
+  {
+   "id": "DEC8_FRUIT_CITRUS",
+   "title": "Fruit · citrus",
+   "theme": "Dec 8 · Finals for review",
+   "section": "Dec 8 · Finals for review",
+   "status": "review",
+   "rooms": [
+    "Dec 8 · Finals for review",
+    "DEC 8:Dec 8 · Finals for review"
+   ],
+   "updated": "2026-12-08T07:58:03Z",
+   "kind": "general",
+   "kindLabel": "DEC 8 · FINAL FOR REVIEW",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "final",
+    "fruit"
+   ],
+   "hue": "mixed",
+   "batch": "dec8_finals_20261208",
+   "file": "img/DEC8_FRUIT_CITRUS.b64",
+   "note": "Fruit neo-brutal round 5, citrus. Native 1024 render."
+  },
+  {
+   "id": "DEC8_BLOG_HEADPHONE_RAVE",
+   "title": "Blog header · What is a headphone rave",
+   "theme": "Dec 8 · Finals for review",
+   "section": "Dec 8 · Finals for review",
+   "status": "review",
+   "rooms": [
+    "Dec 8 · Finals for review",
+    "DEC 8:Dec 8 · Finals for review"
+   ],
+   "updated": "2026-12-08T07:58:03Z",
+   "kind": "general",
+   "kindLabel": "DEC 8 · FINAL FOR REVIEW",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "final",
+    "blog"
+   ],
+   "hue": "mixed",
+   "batch": "dec8_finals_20261208",
+   "file": "img/DEC8_BLOG_HEADPHONE_RAVE.b64",
+   "note": "Blog header 1200x630. Silent speaker stack in a meadow, pink cloud on top. No halo."
+  },
+  {
+   "id": "DEC8_BLOG_DREAM_SHIPS",
+   "title": "Blog header · Dream ships, pocket scion, MIDI",
+   "theme": "Dec 8 · Finals for review",
+   "section": "Dec 8 · Finals for review",
+   "status": "review",
+   "rooms": [
+    "Dec 8 · Finals for review",
+    "DEC 8:Dec 8 · Finals for review"
+   ],
+   "updated": "2026-12-08T07:58:03Z",
+   "kind": "general",
+   "kindLabel": "DEC 8 · FINAL FOR REVIEW",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "final",
+    "blog"
+   ],
+   "hue": "mixed",
+   "batch": "dec8_finals_20261208",
+   "file": "img/DEC8_BLOG_DREAM_SHIPS.b64",
+   "note": "Blog header 1200x630. Pearly teardrop pod with note-bar wings and mushrooms in the porthole, over pink clouds and green hills. No halo (the halo version read weak)."
+  },
+  {
+   "id": "DEC8_BLOG_HALO_MIX",
+   "title": "Blog header · How a halo mix is built",
+   "theme": "Dec 8 · Finals for review",
+   "section": "Dec 8 · Finals for review",
+   "status": "review",
+   "rooms": [
+    "Dec 8 · Finals for review",
+    "DEC 8:Dec 8 · Finals for review"
+   ],
+   "updated": "2026-12-08T07:58:03Z",
+   "kind": "general",
+   "kindLabel": "DEC 8 · FINAL FOR REVIEW",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "final",
+    "blog"
+   ],
+   "hue": "mixed",
+   "batch": "dec8_finals_20261208",
+   "file": "img/DEC8_BLOG_HALO_MIX.b64",
+   "note": "Blog header 1200x630. Pad grid set into a hillside, clouds reflected in the pads."
+  },
+  {
+   "id": "DEC8_BLOG_SILENT_DISCO",
+   "title": "Blog header · Silent disco or headphone rave",
+   "theme": "Dec 8 · Finals for review",
+   "section": "Dec 8 · Finals for review",
+   "status": "review",
+   "rooms": [
+    "Dec 8 · Finals for review",
+    "DEC 8:Dec 8 · Finals for review"
+   ],
+   "updated": "2026-12-08T07:58:03Z",
+   "kind": "general",
+   "kindLabel": "DEC 8 · FINAL FOR REVIEW",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "final",
+    "blog"
+   ],
+   "hue": "mixed",
+   "batch": "dec8_finals_20261208",
+   "file": "img/DEC8_BLOG_SILENT_DISCO.b64",
+   "note": "Blog header 1200x630. Mirror balls on a hill all reflecting one pink cloud."
+  },
+  {
+   "id": "DEC8_RADIO_PLAYER_STONE_RING",
+   "title": "Radio · player art, stone ring",
+   "theme": "Dec 8 · Finals for review",
+   "section": "Dec 8 · Finals for review",
+   "status": "review",
+   "rooms": [
+    "Dec 8 · Finals for review",
+    "DEC 8:Dec 8 · Finals for review"
+   ],
+   "updated": "2026-12-08T07:58:03Z",
+   "kind": "general",
+   "kindLabel": "DEC 8 · FINAL FOR REVIEW",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "final",
+    "radio"
+   ],
+   "hue": "mixed",
+   "batch": "dec8_finals_20261208",
+   "file": "img/DEC8_RADIO_PLAYER_STONE_RING.b64",
+   "note": "HALO Radio default player art, 1200 square. Moss stone ring (from the Moss print), already sent to Matrix for the radio page."
+  },
+  {
+   "id": "DEC8_RADIO_OG_STONE_RING",
+   "title": "Radio · share image, stone ring",
+   "theme": "Dec 8 · Finals for review",
+   "section": "Dec 8 · Finals for review",
+   "status": "review",
+   "rooms": [
+    "Dec 8 · Finals for review",
+    "DEC 8:Dec 8 · Finals for review"
+   ],
+   "updated": "2026-12-08T07:58:03Z",
+   "kind": "general",
+   "kindLabel": "DEC 8 · FINAL FOR REVIEW",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "final",
+    "radio"
+   ],
+   "hue": "mixed",
+   "batch": "dec8_finals_20261208",
+   "file": "img/DEC8_RADIO_OG_STONE_RING.b64",
+   "note": "HALO Radio share (OG) image 1200x630, ring centred on a blurred extension of the Moss print."
   }
  ],
  "updates": [],
