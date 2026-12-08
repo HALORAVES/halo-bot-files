@@ -1,7 +1,7 @@
 {
- "total": 159,
- "done": 159,
- "updated": "2026-11-14T16:30:22Z",
+ "total": 189,
+ "done": 189,
+ "updated": "2026-12-08T04:07:35Z",
  "items": [
   {
    "id": "HYB_SINNER_SKA_F2",
@@ -7669,6 +7669,906 @@
    "note": "FLAGGED, NEEDS NEW PROP. Vise crushing an orange rubber ball; the squeezed ball reads as a butt. Not for use.",
    "batch": "covers_deepdive_v3_20261114",
    "file": "img/COVDD3_1114_NEWAMERICA.b64"
+  },
+  {
+   "id": "PINC_1207_01_SIGNALLANTERN",
+   "title": "PIN CONCEPT 01 · SIGNAL LANTERN (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "signal-lantern"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_01_SIGNALLANTERN.b64",
+   "concept": "A lone figure carries a small lantern into a standing gold ring on a blue-hour salt flat; the ring and the light double in the mirror.",
+   "sound_seed": "patient, devotional, cold air · 70-80 BPM · D Dorian, open fifths · hand-carried bell-tone pulse; wet salt-flat footsteps; long glassy pad that blooms on the downbeat · arc: starts as one pulse, slowly gains a sub and a halo pad, never peaks loud",
+   "qa": "Strong. Ring is vertical (a gate), unlike the flat-halo standard; reads well at 120 px.",
+   "note": "CONCEPT: A lone figure carries a small lantern into a standing gold ring on a blue-hour salt flat; the ring and the light double in the mirror.  ·  SOUND SEED: patient, devotional, cold air · 70-80 BPM · D Dorian, open fifths · hand-carried bell-tone pulse; wet salt-flat footsteps; long glassy pad that blooms on the downbeat · arc: starts as one pulse, slowly gains a sub and a halo pad, never peaks loud  ·  QA: Strong. Ring is vertical (a gate), unlike the flat-halo standard; reads well at 120 px."
+  },
+  {
+   "id": "PINC_1207_02_CLOUDHARBOR",
+   "title": "PIN CONCEPT 02 · CLOUD HARBOR (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "cloud-harbor"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_02_CLOUDHARBOR.b64",
+   "concept": "An empty rowboat floats above a sunrise cloud sea, its mooring rope vanishing into the clouds as if tied to something far below.",
+   "sound_seed": "hopeful, unmoored · 88-96 BPM · F Lydian · creaking wood and rope; oar-drip delays; warm Rhodes chords under tape hiss · arc: drifts, then a soft kick arrives like the boat catching a current",
+   "qa": "Ring is faint at 120 px (thin, pale on pale sky). No figure.",
+   "note": "CONCEPT: An empty rowboat floats above a sunrise cloud sea, its mooring rope vanishing into the clouds as if tied to something far below.  ·  SOUND SEED: hopeful, unmoored · 88-96 BPM · F Lydian · creaking wood and rope; oar-drip delays; warm Rhodes chords under tape hiss · arc: drifts, then a soft kick arrives like the boat catching a current  ·  QA: Ring is faint at 120 px (thin, pale on pale sky). No figure."
+  },
+  {
+   "id": "PINC_1207_03_LISTENINGSTONE",
+   "title": "PIN CONCEPT 03 · THE LISTENING STONE (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "listening-stone"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_03_LISTENINGSTONE.b64",
+   "concept": "A house-sized river stone hovers over mirror water while a small figure lifts one palm toward it, as if listening.",
+   "sound_seed": "weighty stillness, meditative · 60-68 BPM · C Aeolian, drones · granite-low sub drone; single struck stone percussion; breath-like noise swells · arc: almost static; one slow lift where the sub rises a fifth",
+   "qa": "Ring reflection sits in the wrong place for the angle (offset lower right). Palette is pale; good shape read.",
+   "note": "CONCEPT: A house-sized river stone hovers over mirror water while a small figure lifts one palm toward it, as if listening.  ·  SOUND SEED: weighty stillness, meditative · 60-68 BPM · C Aeolian, drones · granite-low sub drone; single struck stone percussion; breath-like noise swells · arc: almost static; one slow lift where the sub rises a fifth  ·  QA: Ring reflection sits in the wrong place for the angle (offset lower right). Palette is pale; good shape read."
+  },
+  {
+   "id": "PINC_1207_04_KITEWITHOUTWIND",
+   "title": "PIN CONCEPT 04 · KITE WITHOUT WIND (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "kite-without-wind"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_04_KITEWITHOUTWIND.b64",
+   "concept": "A figure on a golden cloud sea flies the halo itself like a kite on a long thin string.",
+   "sound_seed": "playful, warm, light-headed · 100-110 BPM · G major / Mixolydian · plucked string that bends like a kite line; airy flute; wind-chime shimmer · arc: gentle build, the string motif rises an octave each section",
+   "qa": "Strong concept, uses the halo as the subject. Ring is a fat torus, more rope-net than flat band.",
+   "note": "CONCEPT: A figure on a golden cloud sea flies the halo itself like a kite on a long thin string.  ·  SOUND SEED: playful, warm, light-headed · 100-110 BPM · G major / Mixolydian · plucked string that bends like a kite line; airy flute; wind-chime shimmer · arc: gentle build, the string motif rises an octave each section  ·  QA: Strong concept, uses the halo as the subject. Ring is a fat torus, more rope-net than flat band."
+  },
+  {
+   "id": "PINC_1207_05_UNFINISHEDSTAIR",
+   "title": "PIN CONCEPT 05 · UNFINISHED STAIR (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "unfinished-stair"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_05_UNFINISHEDSTAIR.b64",
+   "concept": "A white spiral staircase rises out of a lavender sea and ends in air just under the halo.",
+   "sound_seed": "yearning, unresolved · 84-92 BPM · B minor, ends on the IV (no resolve) · ascending arpeggio loop; reverse-reverb piano; soft sea wash · arc: keeps climbing; the last bar cuts before the top",
+   "qa": "Clean. Stairs-to-halo can read slightly spiritual; no explicit symbols.",
+   "note": "CONCEPT: A white spiral staircase rises out of a lavender sea and ends in air just under the halo.  ·  SOUND SEED: yearning, unresolved · 84-92 BPM · B minor, ends on the IV (no resolve) · ascending arpeggio loop; reverse-reverb piano; soft sea wash · arc: keeps climbing; the last bar cuts before the top  ·  QA: Clean. Stairs-to-halo can read slightly spiritual; no explicit symbols."
+  },
+  {
+   "id": "PINC_1207_06_MOONPOOL",
+   "title": "PIN CONCEPT 06 · MOON POOL (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "moon-pool"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_06_MOONPOOL.b64",
+   "concept": "The moon has come down to rest half-submerged in black water; a figure sits at the end of a jetty facing it.",
+   "sound_seed": "nocturnal calm, intimate · 72-78 BPM · E minor, low register · deep round sub; slow tape-warped piano; water lapping under a wooden dock · arc: one long exhale; a quiet midsection, the low end returns at the close",
+   "qa": "Strong dark contrast. Ring reflection splits around the jetty (slightly odd).",
+   "note": "CONCEPT: The moon has come down to rest half-submerged in black water; a figure sits at the end of a jetty facing it.  ·  SOUND SEED: nocturnal calm, intimate · 72-78 BPM · E minor, low register · deep round sub; slow tape-warped piano; water lapping under a wooden dock · arc: one long exhale; a quiet midsection, the low end returns at the close  ·  QA: Strong dark contrast. Ring reflection splits around the jetty (slightly odd)."
+  },
+  {
+   "id": "PINC_1207_07_PRIVATEWEATHER",
+   "title": "PIN CONCEPT 07 · PRIVATE WEATHER (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "private-weather"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_07_PRIVATEWEATHER.b64",
+   "concept": "A figure under an umbrella stands in still blue-hour water, the only rain in the world falling from one small cloud above them.",
+   "sound_seed": "melancholy but sweet · 80-90 BPM · A minor / C major ambiguity · close-mic rain on an umbrella; muted kick like a heartbeat; detuned music-box line · arc: rain starts dry and close, opens into wide reverb as the beat lands",
+   "qa": "Good idea. Ring floats to the side with its reflection under it; figure very small at 120 px.",
+   "note": "CONCEPT: A figure under an umbrella stands in still blue-hour water, the only rain in the world falling from one small cloud above them.  ·  SOUND SEED: melancholy but sweet · 80-90 BPM · A minor / C major ambiguity · close-mic rain on an umbrella; muted kick like a heartbeat; detuned music-box line · arc: rain starts dry and close, opens into wide reverb as the beat lands  ·  QA: Good idea. Ring floats to the side with its reflection under it; figure very small at 120 px."
+  },
+  {
+   "id": "PINC_1207_08_PAPERVOYAGE",
+   "title": "PIN CONCEPT 08 · PAPER VOYAGE (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "paper-voyage"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_08_PAPERVOYAGE.b64",
+   "concept": "A ship-sized folded paper boat sails across a coral sunset cloud sea with a tiny figure at its bow.",
+   "sound_seed": "childlike wonder, nostalgic · 92-100 BPM · D major pentatonic · paper rustle and folds as percussion; toy-glockenspiel lead; warm bass swell · arc: builds like a voyage; full at the 2/3 mark, then glides out",
+   "qa": "Ring faint at 120 px. Paper boat is a familiar motif; execution is clean.",
+   "note": "CONCEPT: A ship-sized folded paper boat sails across a coral sunset cloud sea with a tiny figure at its bow.  ·  SOUND SEED: childlike wonder, nostalgic · 92-100 BPM · D major pentatonic · paper rustle and folds as percussion; toy-glockenspiel lead; warm bass swell · arc: builds like a voyage; full at the 2/3 mark, then glides out  ·  QA: Ring faint at 120 px. Paper boat is a familiar motif; execution is clean."
+  },
+  {
+   "id": "PINC_1207_09_MOTHANDLAMP",
+   "title": "PIN CONCEPT 09 · MOTH AND LAMP (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "moth-and-lamp"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_09_MOTHANDLAMP.b64",
+   "concept": "A giant ivory moth rests on a dark dusk cloud sea, turned toward the glowing halo like a lamp.",
+   "sound_seed": "drawn-in, hypnotic · 110-118 BPM · F# Phrygian · fluttering wing-beat hi-hats; low lamp-hum drone; filtered vocal \"ah\" pad · arc: slow pull toward the drop, the hum grows into the bass",
+   "qa": "Strong at thumbnail. Ring is chunkier and more orange than the God Is Forever standard.",
+   "note": "CONCEPT: A giant ivory moth rests on a dark dusk cloud sea, turned toward the glowing halo like a lamp.  ·  SOUND SEED: drawn-in, hypnotic · 110-118 BPM · F# Phrygian · fluttering wing-beat hi-hats; low lamp-hum drone; filtered vocal \"ah\" pad · arc: slow pull toward the drop, the hum grows into the bass  ·  QA: Strong at thumbnail. Ring is chunkier and more orange than the God Is Forever standard."
+  },
+  {
+   "id": "PINC_1207_10_DESERTSNOWFALL",
+   "title": "PIN CONCEPT 10 · DESERT SNOWFALL (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "desert-snowfall"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_10_DESERTSNOWFALL.b64",
+   "concept": "Snow falls from inside the halo onto one small patch of desert dune where a figure holds out a hand.",
+   "sound_seed": "miraculous, dry heat into cool relief · 96-104 BPM · E Mixolydian · sand shaker loops; crystalline granular snow sparkles; warm oud-like pluck (no specific tradition) · arc: dry and sparse, then the sparkle layer opens the whole mix",
+   "qa": "Strong original idea; reads at 120 px. Sky upper half a little flat.",
+   "note": "CONCEPT: Snow falls from inside the halo onto one small patch of desert dune where a figure holds out a hand.  ·  SOUND SEED: miraculous, dry heat into cool relief · 96-104 BPM · E Mixolydian · sand shaker loops; crystalline granular snow sparkles; warm oud-like pluck (no specific tradition) · arc: dry and sparse, then the sparkle layer opens the whole mix  ·  QA: Strong original idea; reads at 120 px. Sky upper half a little flat."
+  },
+  {
+   "id": "PINC_1207_11_TIDEPILLAR",
+   "title": "PIN CONCEPT 11 · TIDE PILLAR (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "tide-pillar"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_11_TIDEPILLAR.b64",
+   "concept": "A frozen glassy column of water rises from a storm-grey sea into the clouds, ringed by the halo at mid-height.",
+   "sound_seed": "ominous calm, monumental · 120-126 BPM · C Phrygian · sub-bass swell like pressure; rain-hiss; metallic bowed resonance · arc: tension holds, a long riser into a heavy, slow drop",
+   "qa": "Moody and different. Pillar plus horizontal ring could read like a cross/pole shape at small size, check. Gold light streak beside the column is odd.",
+   "note": "CONCEPT: A frozen glassy column of water rises from a storm-grey sea into the clouds, ringed by the halo at mid-height.  ·  SOUND SEED: ominous calm, monumental · 120-126 BPM · C Phrygian · sub-bass swell like pressure; rain-hiss; metallic bowed resonance · arc: tension holds, a long riser into a heavy, slow drop  ·  QA: Moody and different. Pillar plus horizontal ring could read like a cross/pole shape at small size, check. Gold light streak beside the column is odd."
+  },
+  {
+   "id": "PINC_1207_12_TIDEPIANO",
+   "title": "PIN CONCEPT 12 · TIDE PIANO (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "tide-piano"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_12_TIDEPIANO.b64",
+   "concept": "A grand piano stands in rose-dawn mirror water with a small figure playing it.",
+   "sound_seed": "tender, cinematic · 68-74 BPM · Ab major · felt piano with water drips; string swell · arc: solo piano, then strings flood in like rising tide",
+   "qa": "Piano-in-water is a known trope; ring faint at 120 px. Weakest on originality.",
+   "note": "CONCEPT: A grand piano stands in rose-dawn mirror water with a small figure playing it.  ·  SOUND SEED: tender, cinematic · 68-74 BPM · Ab major · felt piano with water drips; string swell · arc: solo piano, then strings flood in like rising tide  ·  QA: Piano-in-water is a known trope; ring faint at 120 px. Weakest on originality."
+  },
+  {
+   "id": "PINC_1207_13_AFTERTHEBELL",
+   "title": "PIN CONCEPT 13 · AFTER THE BELL (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "after-the-bell"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_13_AFTERTHEBELL.b64",
+   "concept": "A huge bronze bell hangs from nothing over a teal cloud sea; ripples spread through the clouds where its tone landed.",
+   "sound_seed": "resonant, still aftermath · 76-84 BPM · D minor, bell partials · struck bell with long decay; ripple-delay echoes; low wordless pad · arc: begins on the strike, the whole track lives in the decay",
+   "qa": "Ring reads as a flat disc/donut, not a translucent band. Bell could read churchy to some.",
+   "note": "CONCEPT: A huge bronze bell hangs from nothing over a teal cloud sea; ripples spread through the clouds where its tone landed.  ·  SOUND SEED: resonant, still aftermath · 76-84 BPM · D minor, bell partials · struck bell with long decay; ripple-delay echoes; low wordless pad · arc: begins on the strike, the whole track lives in the decay  ·  QA: Ring reads as a flat disc/donut, not a translucent band. Bell could read churchy to some."
+  },
+  {
+   "id": "PINC_1207_14_KEEPEROFTHECLOUDSE",
+   "title": "PIN CONCEPT 14 · KEEPER OF THE CLOUD SEA (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "keeper-of-the-cloud-sea"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_14_KEEPEROFTHECLOUDSE.b64",
+   "concept": "A lighthouse on a rock above an indigo cloud sea aims its beam at the halo and lights it gold.",
+   "sound_seed": "watchful, warm in the dark · 118-124 BPM · B minor · sweeping filter like a rotating beam; foghorn-like sub; starry arps · arc: beam sweeps every 8 bars; final sweep opens fully",
+   "qa": "Strong dark contrast. Lighthouse is a familiar image; tiny figure on the gallery.",
+   "note": "CONCEPT: A lighthouse on a rock above an indigo cloud sea aims its beam at the halo and lights it gold.  ·  SOUND SEED: watchful, warm in the dark · 118-124 BPM · B minor · sweeping filter like a rotating beam; foghorn-like sub; starry arps · arc: beam sweeps every 8 bars; final sweep opens fully  ·  QA: Strong dark contrast. Lighthouse is a familiar image; tiny figure on the gallery."
+  },
+  {
+   "id": "PINC_1207_15_ONERUNGSHORT",
+   "title": "PIN CONCEPT 15 · ONE RUNG SHORT (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "one-rung-short"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_15_ONERUNGSHORT.b64",
+   "concept": "A tall ladder stands alone on mirror water, its top just under a floating gold ring that stays out of reach.",
+   "sound_seed": "aspirational, minimal · 90-98 BPM · G Lydian · rising four-note motif; wooden knock percussion; clean sine pads · arc: every section adds one step, never quite resolves",
+   "qa": "Very readable. Ring lattice came out quatrefoil, not hexagon, and is opaque; needs a ring swap to meet the standard.",
+   "note": "CONCEPT: A tall ladder stands alone on mirror water, its top just under a floating gold ring that stays out of reach.  ·  SOUND SEED: aspirational, minimal · 90-98 BPM · G Lydian · rising four-note motif; wooden knock percussion; clean sine pads · arc: every section adds one step, never quite resolves  ·  QA: Very readable. Ring lattice came out quatrefoil, not hexagon, and is opaque; needs a ring swap to meet the standard."
+  },
+  {
+   "id": "PINC_1207_16_SKYSWIMMER",
+   "title": "PIN CONCEPT 16 · SKY SWIMMER (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "sky-swimmer"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_16_SKYSWIMMER.b64",
+   "concept": "A figure floats on their back in the open sky as if it were a pool, ripples spreading through the air around them.",
+   "sound_seed": "weightless, sunny, carefree · 104-112 BPM · A major · underwater-filtered drums; bubbles; bright pool-light synth plucks · arc: floats in and out of a low-pass, opens up on the hook",
+   "qa": "Swimmer is tiny with skin tones; check swimwear reads clearly for All Ages before use. Ring sits below the figure.",
+   "note": "CONCEPT: A figure floats on their back in the open sky as if it were a pool, ripples spreading through the air around them.  ·  SOUND SEED: weightless, sunny, carefree · 104-112 BPM · A major · underwater-filtered drums; bubbles; bright pool-light synth plucks · arc: floats in and out of a low-pass, opens up on the hook  ·  QA: Swimmer is tiny with skin tones; check swimwear reads clearly for All Ages before use. Ring sits below the figure."
+  },
+  {
+   "id": "PINC_1207_17_DRIFTBED",
+   "title": "PIN CONCEPT 17 · DRIFT BED (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "drift-bed"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_17_DRIFTBED.b64",
+   "concept": "An unmade bed floats like a raft on a mauve dusk sea; a figure sits on its edge as the halo glows low like a distant lamp.",
+   "sound_seed": "sleepy, tender, lucid-dream · 70-76 BPM · F major 7 colours · soft sheet rustle; slow lullaby keys; wave-wash sidechain · arc: lulling; dips into a dreamy half-time section and back",
+   "qa": "Strong, original. Ring is vertical (gate-like) with correct reflection.",
+   "note": "CONCEPT: An unmade bed floats like a raft on a mauve dusk sea; a figure sits on its edge as the halo glows low like a distant lamp.  ·  SOUND SEED: sleepy, tender, lucid-dream · 70-76 BPM · F major 7 colours · soft sheet rustle; slow lullaby keys; wave-wash sidechain · arc: lulling; dips into a dreamy half-time section and back  ·  QA: Strong, original. Ring is vertical (gate-like) with correct reflection."
+  },
+  {
+   "id": "PINC_1207_18_AURORAFOOTPRINTS",
+   "title": "PIN CONCEPT 18 · AURORA FOOTPRINTS (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "aurora-footprints"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_18_AURORAFOOTPRINTS.b64",
+   "concept": "One line of footprints leads to a lone figure in a snow field under violet aurora and a gold ring.",
+   "sound_seed": "cold, devotional, vast · 122-128 BPM · E Dorian · crunching snow steps as hats; aurora shimmer pads; deep sub pulse · arc: steady trance walk that brightens each phrase",
+   "qa": "Clear read. Ring thin and a bit faint on the dark sky; aurora green kept to teal, no lime.",
+   "note": "CONCEPT: One line of footprints leads to a lone figure in a snow field under violet aurora and a gold ring.  ·  SOUND SEED: cold, devotional, vast · 122-128 BPM · E Dorian · crunching snow steps as hats; aurora shimmer pads; deep sub pulse · arc: steady trance walk that brightens each phrase  ·  QA: Clear read. Ring thin and a bit faint on the dark sky; aurora green kept to teal, no lime."
+  },
+  {
+   "id": "PINC_1207_19_THELONGTABLE",
+   "title": "PIN CONCEPT 19 · THE LONG TABLE (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "the-long-table"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_19_THELONGTABLE.b64",
+   "concept": "An endless linen table runs out into a grey sea toward one empty chair beneath the halo.",
+   "sound_seed": "waiting, ceremonial, quiet · 64-72 BPM · C minor, sparse · empty-room tone; low cello drone; single glass-tap motif · arc: almost static; the glass-tap repeats like a held breath",
+   "qa": "v2 re-render. Scale is dreamlike (figure stands on the table). Pale palette.",
+   "note": "CONCEPT: An endless linen table runs out into a grey sea toward one empty chair beneath the halo.  ·  SOUND SEED: waiting, ceremonial, quiet · 64-72 BPM · C minor, sparse · empty-room tone; low cello drone; single glass-tap motif · arc: almost static; the glass-tap repeats like a held breath  ·  QA: v2 re-render. Scale is dreamlike (figure stands on the table). Pale palette."
+  },
+  {
+   "id": "PINC_1207_20_RAINRETURNS",
+   "title": "PIN CONCEPT 20 · RAIN RETURNS (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "rain-returns"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_20_RAINRETURNS.b64",
+   "concept": "Rain falls upward from a still lake through the halo around a lone figure.",
+   "sound_seed": "reversal, lift, release · 124-128 BPM · D major, reversed swells · reversed rain and reverse-reverb hits; rising granular sparkles; airy lead · arc: everything swells backwards into a big release",
+   "qa": "Strong, clear symmetry. Ring is chunky but bright; reads well at 120 px.",
+   "note": "CONCEPT: Rain falls upward from a still lake through the halo around a lone figure.  ·  SOUND SEED: reversal, lift, release · 124-128 BPM · D major, reversed swells · reversed rain and reverse-reverb hits; rising granular sparkles; airy lead · arc: everything swells backwards into a big release  ·  QA: Strong, clear symmetry. Ring is chunky but bright; reads well at 120 px."
+  },
+  {
+   "id": "PINC_1207_21_LIGHTANCHOR",
+   "title": "PIN CONCEPT 21 · LIGHT ANCHOR (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "light-anchor"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_21_LIGHTANCHOR.b64",
+   "concept": "A heavy iron anchor floats up like a balloon on a rope held by a figure standing in a sunrise sea.",
+   "sound_seed": "paradox, buoyant, grounded · 94-102 BPM · Bb major · heavy low-chain rattle filtered soft; buoyant pizzicato; warm horn pad · arc: heavy intro that lightens bar by bar",
+   "qa": "Original. Anchor shape is also a traditional symbol in some contexts; flag. Ring faint at 120 px.",
+   "note": "CONCEPT: A heavy iron anchor floats up like a balloon on a rope held by a figure standing in a sunrise sea.  ·  SOUND SEED: paradox, buoyant, grounded · 94-102 BPM · Bb major · heavy low-chain rattle filtered soft; buoyant pizzicato; warm horn pad · arc: heavy intro that lightens bar by bar  ·  QA: Original. Anchor shape is also a traditional symbol in some contexts; flag. Ring faint at 120 px."
+  },
+  {
+   "id": "PINC_1207_22_ONEFISHSKY",
+   "title": "PIN CONCEPT 22 · ONE FISH SKY (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "one-fish-sky"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_22_ONEFISHSKY.b64",
+   "concept": "A building-sized fishbowl with one goldfish sits on a turquoise-sky cloud sea; a figure looks up from its base.",
+   "sound_seed": "quirky, bright, curious · 108-116 BPM · C major · glass-bowl tap percussion; bubble synth; plucky bass · arc: bouncy and steady, a playful break mid-track",
+   "qa": "Bold color pop, reads well. More playful than calm; goldfish is very saturated.",
+   "note": "CONCEPT: A building-sized fishbowl with one goldfish sits on a turquoise-sky cloud sea; a figure looks up from its base.  ·  SOUND SEED: quirky, bright, curious · 108-116 BPM · C major · glass-bowl tap percussion; bubble synth; plucky bass · arc: bouncy and steady, a playful break mid-track  ·  QA: Bold color pop, reads well. More playful than calm; goldfish is very saturated."
+  },
+  {
+   "id": "PINC_1207_23_SWINGFROMTHEHALO",
+   "title": "PIN CONCEPT 23 · SWING FROM THE HALO (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "swing-from-the-halo"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_23_SWINGFROMTHEHALO.b64",
+   "concept": "A figure sits on a swing hung from the gold ring, high above a pink-violet twilight cloud sea.",
+   "sound_seed": "carefree, dreamy, romantic · 86-94 BPM · E major / Lydian · creaking-rope pendulum rhythm; swing-time hats; soft vocal-chop pad · arc: pendulum swing grows wider, then settles",
+   "qa": "Strong. Ring is the subject and reads clearly. Figure has visible curly hair from behind only.",
+   "note": "CONCEPT: A figure sits on a swing hung from the gold ring, high above a pink-violet twilight cloud sea.  ·  SOUND SEED: carefree, dreamy, romantic · 86-94 BPM · E major / Lydian · creaking-rope pendulum rhythm; swing-time hats; soft vocal-chop pad · arc: pendulum swing grows wider, then settles  ·  QA: Strong. Ring is the subject and reads clearly. Figure has visible curly hair from behind only."
+  },
+  {
+   "id": "PINC_1207_24_WARMICEBERG",
+   "title": "PIN CONCEPT 24 · WARM ICEBERG (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "warm-iceberg"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_24_WARMICEBERG.b64",
+   "concept": "An iceberg glows amber from inside in black arctic water; a figure stands on top as a gold ring floats beside it.",
+   "sound_seed": "hidden warmth, isolation · 74-82 BPM · F minor · ice-crack transients; warm analog pad from within; deep water sub · arc: cold and sparse; the warm pad slowly takes over",
+   "qa": "Strong dark contrast. Ring is vertical, clear reflection; good grid variety.",
+   "note": "CONCEPT: An iceberg glows amber from inside in black arctic water; a figure stands on top as a gold ring floats beside it.  ·  SOUND SEED: hidden warmth, isolation · 74-82 BPM · F minor · ice-crack transients; warm analog pad from within; deep water sub · arc: cold and sparse; the warm pad slowly takes over  ·  QA: Strong dark contrast. Ring is vertical, clear reflection; good grid variety."
+  },
+  {
+   "id": "PINC_1207_25_LASTSTOPCLOUD",
+   "title": "PIN CONCEPT 25 · LAST STOP: CLOUD (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "last-stop-cloud"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_25_LASTSTOPCLOUD.b64",
+   "concept": "An empty teal train carriage stands stopped on a golden cloud sea; a figure walks away from its open doors.",
+   "sound_seed": "nostalgic arrival, bittersweet · 98-106 BPM · A Mixolydian · train-door hiss and soft air brakes; rail clack rhythm; warm tape chords · arc: arrives on a rhythm that slowly dissolves into pads",
+   "qa": "Direct nod to Dec 7 pin #0. Carriage windows are clean (no signage seen); check at 100%.",
+   "note": "CONCEPT: An empty teal train carriage stands stopped on a golden cloud sea; a figure walks away from its open doors.  ·  SOUND SEED: nostalgic arrival, bittersweet · 98-106 BPM · A Mixolydian · train-door hiss and soft air brakes; rail clack rhythm; warm tape chords · arc: arrives on a rhythm that slowly dissolves into pads  ·  QA: Direct nod to Dec 7 pin #0. Carriage windows are clean (no signage seen); check at 100%."
+  },
+  {
+   "id": "PINC_1207_26_WEATHERHALLWAY",
+   "title": "PIN CONCEPT 26 · WEATHER HALLWAY (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "weather-hallway"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_26_WEATHERHALLWAY.b64",
+   "concept": "Clouds drift down through skylights into an endless mustard hallway; the halo hangs in the open sky above.",
+   "sound_seed": "uncanny, liminal, warm · 100-108 BPM · B Locrian touches over major pad · hallway room reverb; HVAC-like hum filtered into pad; distant footsteps · arc: uncanny loop that brightens when the clouds \"enter\"",
+   "qa": "Direct nod to Dec 7 pin #4. Horizon rule broken (interior); hallway walls could feel like concrete-adjacent, reads mustard plaster.",
+   "note": "CONCEPT: Clouds drift down through skylights into an endless mustard hallway; the halo hangs in the open sky above.  ·  SOUND SEED: uncanny, liminal, warm · 100-108 BPM · B Locrian touches over major pad · hallway room reverb; HVAC-like hum filtered into pad; distant footsteps · arc: uncanny loop that brightens when the clouds \"enter\"  ·  QA: Direct nod to Dec 7 pin #4. Horizon rule broken (interior); hallway walls could feel like concrete-adjacent, reads mustard plaster."
+  },
+  {
+   "id": "PINC_1207_27_EDGESITTER",
+   "title": "PIN CONCEPT 27 · EDGE SITTER (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "edge-sitter"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_27_EDGESITTER.b64",
+   "concept": "A figure sits on a grassy cliff edge, legs dangling over a bright cloud sea under deep cobalt sky, the halo out over the void.",
+   "sound_seed": "brave, open, clear-headed · 112-120 BPM · G Lydian · wind gust swells; acoustic-ish pluck loop; big open pad · arc: calm verse, wide airy chorus",
+   "qa": "Direct nod to Dec 7 pin #1, no road or sign. Figure is larger with visible hair; still faceless. Saturated, punchy.",
+   "note": "CONCEPT: A figure sits on a grassy cliff edge, legs dangling over a bright cloud sea under deep cobalt sky, the halo out over the void.  ·  SOUND SEED: brave, open, clear-headed · 112-120 BPM · G Lydian · wind gust swells; acoustic-ish pluck loop; big open pad · arc: calm verse, wide airy chorus  ·  QA: Direct nod to Dec 7 pin #1, no road or sign. Figure is larger with visible hair; still faceless. Saturated, punchy."
+  },
+  {
+   "id": "PINC_1207_28_ASCENTGRADIENT",
+   "title": "PIN CONCEPT 28 · ASCENT GRADIENT (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "ascent-gradient"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_28_ASCENTGRADIENT.b64",
+   "concept": "A small figure in an orange hoodie rises through a cobalt-to-ember gradient toward the gold ring.",
+   "sound_seed": "transcendent, slow lift · 128-134 BPM · D Lydian · long rising Shepard-style pad; heartbeat kick; airy vocal swell · arc: one continuous rise, no drop, just lift",
+   "qa": "Strong thumbnail read. No horizon (gradient only). Secular figure, no religious styling.",
+   "note": "CONCEPT: A small figure in an orange hoodie rises through a cobalt-to-ember gradient toward the gold ring.  ·  SOUND SEED: transcendent, slow lift · 128-134 BPM · D Lydian · long rising Shepard-style pad; heartbeat kick; airy vocal swell · arc: one continuous rise, no drop, just lift  ·  QA: Strong thumbnail read. No horizon (gradient only). Secular figure, no religious styling."
+  },
+  {
+   "id": "PINC_1207_29_THEFOLD",
+   "title": "PIN CONCEPT 29 · THE FOLD (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "the-fold"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_29_THEFOLD.b64",
+   "concept": "A colossal white ribbon curls out of a misty sunrise meadow, framing the halo in its loop.",
+   "sound_seed": "awe, gentle vastness · 90-96 BPM · F Lydian · fabric-whoosh transitions; dawn air bed; slow string loop · arc: grows like the ribbon unfurling; settles into a warm loop",
+   "qa": "v2 re-render (v1 ring invisible). Ribbon reads more sculptural than liminal.",
+   "note": "CONCEPT: A colossal white ribbon curls out of a misty sunrise meadow, framing the halo in its loop.  ·  SOUND SEED: awe, gentle vastness · 90-96 BPM · F Lydian · fabric-whoosh transitions; dawn air bed; slow string loop · arc: grows like the ribbon unfurling; settles into a warm loop  ·  QA: v2 re-render (v1 ring invisible). Ribbon reads more sculptural than liminal."
+  },
+  {
+   "id": "PINC_1207_30_BLOOMOVERWATER",
+   "title": "PIN CONCEPT 30 · BLOOM OVER WATER (working title)",
+   "theme": "Pin Concepts Dec 7 (grade me)",
+   "section": "Pin Concepts Dec 7 (grade me)",
+   "status": "review",
+   "rooms": [
+    "Pin Concepts Dec 7 (grade me)",
+    "DEC 7:Pin Concepts Dec 7 (grade me)"
+   ],
+   "updated": "2026-12-08T04:07:35Z",
+   "kind": "general",
+   "kindLabel": "PIN CONCEPTS · DEC 7",
+   "source_pins": [],
+   "refs": [],
+   "tags": [
+    "dec2026",
+    "cover",
+    "album-concept",
+    "pin-concepts",
+    "bloom-over-water"
+   ],
+   "hue": "mixed",
+   "batch": "pin_concepts_20261207",
+   "file": "img/PINC_1207_30_BLOOMOVERWATER.b64",
+   "concept": "A glowing magenta-tangerine cloud bloom opens from a violet dusk lake as a lone figure watches from the shore.",
+   "sound_seed": "euphoric calm, bloom · 118-124 BPM · A minor to C major lift · granular bloom swells; sub pulse like a heartbeat; shimmering bell lead · arc: slow bloom intro into a euphoric but soft peak",
+   "qa": "Strong color and contrast. Ring is a thin single row of hexes; reflection lands on the figure.",
+   "note": "CONCEPT: A glowing magenta-tangerine cloud bloom opens from a violet dusk lake as a lone figure watches from the shore.  ·  SOUND SEED: euphoric calm, bloom · 118-124 BPM · A minor to C major lift · granular bloom swells; sub pulse like a heartbeat; shimmering bell lead · arc: slow bloom intro into a euphoric but soft peak  ·  QA: Strong color and contrast. Ring is a thin single row of hexes; reflection lands on the figure."
   }
  ],
  "updates": [],
@@ -27740,6 +28640,43 @@
   }
  ],
  "changelog": [
+  {
+   "at": "2026-12-08T04:07:35Z",
+   "batch": "pin_concepts_20261207",
+   "added": [
+    "PINC_1207_01_SIGNALLANTERN",
+    "PINC_1207_02_CLOUDHARBOR",
+    "PINC_1207_03_LISTENINGSTONE",
+    "PINC_1207_04_KITEWITHOUTWIND",
+    "PINC_1207_05_UNFINISHEDSTAIR",
+    "PINC_1207_06_MOONPOOL",
+    "PINC_1207_07_PRIVATEWEATHER",
+    "PINC_1207_08_PAPERVOYAGE",
+    "PINC_1207_09_MOTHANDLAMP",
+    "PINC_1207_10_DESERTSNOWFALL",
+    "PINC_1207_11_TIDEPILLAR",
+    "PINC_1207_12_TIDEPIANO",
+    "PINC_1207_13_AFTERTHEBELL",
+    "PINC_1207_14_KEEPEROFTHECLOUDSE",
+    "PINC_1207_15_ONERUNGSHORT",
+    "PINC_1207_16_SKYSWIMMER",
+    "PINC_1207_17_DRIFTBED",
+    "PINC_1207_18_AURORAFOOTPRINTS",
+    "PINC_1207_19_THELONGTABLE",
+    "PINC_1207_20_RAINRETURNS",
+    "PINC_1207_21_LIGHTANCHOR",
+    "PINC_1207_22_ONEFISHSKY",
+    "PINC_1207_23_SWINGFROMTHEHALO",
+    "PINC_1207_24_WARMICEBERG",
+    "PINC_1207_25_LASTSTOPCLOUD",
+    "PINC_1207_26_WEATHERHALLWAY",
+    "PINC_1207_27_EDGESITTER",
+    "PINC_1207_28_ASCENTGRADIENT",
+    "PINC_1207_29_THEFOLD",
+    "PINC_1207_30_BLOOMOVERWATER"
+   ],
+   "note": "Pin Concepts Dec 7 (grade me): 30 album cover concepts with sound seeds"
+  },
   {
    "at": "2026-11-14T16:30:22Z",
    "batch": "covers_pinstyle_20261114",
